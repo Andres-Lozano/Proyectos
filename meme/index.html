@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Sumador simple</title>
+		<style>
+			body { font-family: Arial, Helvetica, sans-serif; max-width:480px; margin:40px auto; padding:0 16px; }
+			label { display:block; margin-top:12px; }
+			input[type="number"] { width:100%; padding:8px; font-size:16px; margin-top:6px; box-sizing:border-box; }
+			button { display:block; margin:14px auto 0; padding:10px 16px; font-size:16px; cursor:pointer; }
+			#result { margin-top:14px; font-weight:600; }
+			.error { color:#b00020; }
+			.ok { color:#0b6623; }
+		</style>
+	</head>
+	<body>
+		<h1>Sumar dos números</h1>
+
+
+		<label for="num1">Número 1</label>
+		<input id="num1" type="number" inputmode="decimal" step="any" placeholder="Digite el valor 1" />
+
+		<label for="num2">Número 2</label>
+		<input id="num2" type="number" inputmode="decimal" step="any" placeholder="Digite el valor 2" />
+
+		<button id="sumarBtn" type="button">Sumar</button>
+
+		<div id="resultBox" style="border:1px solid #ddd; background:#fafafa; padding:12px; margin-top:12px; border-radius:6px; min-height:36px;">
+			<div id="result" aria-live="polite"></div>
+		</div>
+
+		<script src="./sumar.js"></script>
+
+        		<div style="text-align:center; margin-top:12px;">
+			<img src="https://media.tenor.com/bIQbqyFxxjcAAAAe/confia-confia-meme.png" alt="confia meme" style="max-width:100%; height:auto; display:inline-block;" />
+		</div>
+	</body>
+</html>
+
